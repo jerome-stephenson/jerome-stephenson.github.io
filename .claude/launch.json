@@ -1,0 +1,7 @@
+﻿{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "portfolio-static", "runtimeExecutable": "npx", "runtimeArgs": ["--yes", "serve@14", "out", "-l", "4173"], "port": 4173 },
+    { "name": "portfolio-dev", "runtimeExecutable": "npm", "runtimeArgs": ["run", "dev"], "port": 3000 }
+  ]
+}
