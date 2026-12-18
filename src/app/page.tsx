@@ -122,6 +122,7 @@ export default function Home() {
           </div>
           <div className="mt-8 flex flex-wrap gap-3">
             <ActionLink link={{ label: "See my work", href: "#services" }} />
+            <ActionLink link={{ label: "Take the 3D tour", href: "/tour/" }} />
             <ActionLink link={{ label: "Email me", href: `mailto:${profile.email}` }} />
             <ActionLink link={{ label: "GitHub", href: profile.github }} />
           </div>

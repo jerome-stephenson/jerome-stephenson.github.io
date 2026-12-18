@@ -18,7 +18,7 @@ export const profile = {
   name: "Jerome Stephenson",
   handle: "AlgoRen",
   location: "Orlando, FL",
-  headline: "Full-stack developer building client portals, automations, and AI tools for growing businesses.",
+  headline: "Full-stack developer building web apps, automations, and AI tools for growing businesses.",
   bio: [
     "I build and run production software for small and mid-size businesses: client-facing websites with their own CRM, secure web apps with two-factor sign-in and billing, and multi-agent AI systems that take repetitive work off people's plates.",
     "Before writing code full time I spent years in software sales, technical support, and print design. That's why I build for how clients and teams actually work, and why I can explain a technical tradeoff in plain language.",
@@ -31,12 +31,14 @@ export const services: Entry[] = [
   {
     slug: "crc-event-management",
     name: "CRC Event Management",
-    tagline: "Event planning company site with a built-in lead CRM",
+    tagline: "Event planning company site with a blog, lead CRM and stats dashboard",
     summary:
-      "Marketing site for an Orlando and Tampa event planner, extended with lead capture, a password-protected admin CRM, and marketing attribution so the owner can see which channels bring in business.",
+      "Marketing site and blog for an Orlando and Tampa event planner, extended with lead capture and a password-protected admin area where the owner manages leads and sees site traffic and which channels bring in business.",
     highlights: [
+      "Blog written in Markdown, with tags, author pages, and pagination",
       "Contact and newsletter APIs that store leads in Postgres (Supabase) and email the owner",
-      "Admin CRM dashboard with lead table, analytics panel, and attribution tracking",
+      "Admin CRM with a lead table and attribution tracking on every lead",
+      "Stats dashboard: page views, unique visitors, visits, and bounce rate from Umami, plus a breakdown of where leads come from",
       "Jest tests and a GitHub Actions gate on every change; auto-deploys to DigitalOcean behind Cloudflare",
     ],
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase / Postgres", "GitHub Actions", "DigitalOcean"],
