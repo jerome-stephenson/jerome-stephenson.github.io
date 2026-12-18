@@ -16,13 +16,13 @@ const geistMono = Geist_Mono({
 const title = `${profile.name}: Full-Stack, AI & Automation Developer`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://algoren.github.io"),
+  metadataBase: new URL("https://jerome-stephenson.github.io"),
   title,
   description: profile.headline,
   openGraph: {
     title,
     description: profile.headline,
-    url: "https://algoren.github.io/",
+    url: "https://jerome-stephenson.github.io/",
     type: "website",
   },
 };

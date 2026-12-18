@@ -1,8 +1,8 @@
-# algoren.github.io
+# jerome-stephenson.github.io
 
 Portfolio site for Jerome Stephenson: full-stack, AI, and automation developer in Orlando, FL.
 
-Live at **https://algoren.github.io**
+Live at **https://jerome-stephenson.github.io**
 
 ## Stack
 Next.js (App Router, static export) · TypeScript · Tailwind CSS · GitHub Pages via GitHub Actions
@@ -26,4 +26,3 @@ npm run build      # static site written to ./out
 2. CI must pass (lint, type-check, build).
 3. Merge into `main` → GitHub Actions builds and publishes to Pages.
 
-The 2020 version of this site is preserved at the `legacy-2020-portfolio` tag.
