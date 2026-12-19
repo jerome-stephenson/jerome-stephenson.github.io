@@ -61,7 +61,7 @@ Both read their text from the same file, so they always match.
 `Next.js` `TypeScript` `Tailwind CSS` `Supabase / Postgres` `GitHub Actions` `DigitalOcean`
 
 ### ZBK26
-**A weather app for skaters, riders, and skiers, plus 01SA, a team of AI agents that run outreach.** · Repo access available on request
+**A weather app for skaters, riders, and skiers, plus 01SA, a team of AI agents that run outreach.** · [Landing page](https://zeusbekind.com/) · [Live app](https://app.zeusbekind.com/) · Repo access available on request
 
 <table>
   <tr>
