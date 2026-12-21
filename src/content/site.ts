@@ -78,6 +78,8 @@ export const projects: Entry[] = [
     ],
     stack: ["React Native", "Node.js", "Python", "PostgreSQL", "Redis", "Docker", "CrewAI", "LangGraph"],
     links: [
+      { label: "Visit landing page", href: "https://zeusbekind.com/" },
+      { label: "Open the app", href: "https://app.zeusbekind.com/" },
       { label: "View repo", note: "Repo access available on request" },
       { label: "Design decisions", note: "Write-up coming soon" },
     ],
