@@ -42,7 +42,11 @@ export const services: Entry[] = [
       "Jest tests and a GitHub Actions gate on every change; auto-deploys to DigitalOcean behind Cloudflare",
     ],
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Supabase / Postgres", "GitHub Actions", "DigitalOcean"],
-    links: [{ label: "Visit live site", href: "https://www.crceventmanagement.com/" }],
+    links: [
+      { label: "Visit live site", href: "https://www.crceventmanagement.com/" },
+      { label: "View repo", note: "Repo access available on request" },
+      { label: "Design decisions", note: "Write-up coming soon" },
+    ],
   },
   {
     slug: "3abn-pools",
@@ -97,7 +101,12 @@ export const projects: Entry[] = [
       "Similarity search (pg_trgm) to connect related entries; Docker build with health-checked, auto-rollback deploys",
     ],
     stack: ["Next.js", "TypeScript", "Supabase / Postgres", "Stripe", "Capacitor", "Docker"],
-    links: [{ label: "Visit app", href: "https://preonlyi.app/" }],
+    links: [
+      { label: "Visit landing page", href: "https://preonlyi.com/" },
+      { label: "Open the app", href: "https://preonlyi.app/" },
+      { label: "View repo", note: "Repo access available on request" },
+      { label: "Design decisions", note: "Write-up coming soon" },
+    ],
   },
 ];
 

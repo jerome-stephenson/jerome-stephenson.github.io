@@ -49,7 +49,7 @@ Both read their text from the same file, so they always match.
 ## Featured projects
 
 ### CRC Event Management
-**An event-planning company's website, with a blog, a lead CRM, and a stats dashboard.** · [Live site](https://www.crceventmanagement.com/)
+**An event-planning company's website, with a blog, a lead CRM, and a stats dashboard.** · [Live site](https://www.crceventmanagement.com/) · Repo access available on request
 
 ![The CRC Event Management home page: "Save time, reduce stress, get professional expertise."](.github/readme/crc.webp)
 
@@ -78,7 +78,7 @@ Both read their text from the same file, so they always match.
 `React Native` `Node.js` `Python` `PostgreSQL` `Redis` `Docker` `CrewAI` `LangGraph`
 
 ### PreOnlyi
-**A private journaling app that maps how your thinking connects over time.** · [Live app](https://preonlyi.app/)
+**A private journaling app that maps how your thinking connects over time.** · [Landing page](https://preonlyi.com/) · [Live app](https://preonlyi.app/) · Repo access available on request
 
 <table>
   <tr>
